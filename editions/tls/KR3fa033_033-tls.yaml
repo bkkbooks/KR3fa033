@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa033/tls/v1/juan/33
+seq: 33
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 地圓說
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa033.xml
+hash: sha256:55ac6004e857ce9a86b86d00f469c91ea05eda48979e2814bade53d943f1dd07

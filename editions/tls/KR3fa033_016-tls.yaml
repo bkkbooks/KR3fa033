@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa033/tls/v1/juan/16
+seq: 16
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 渾天者天色地外地如雞中之黃則凡言渾天之義者皆為地圓之説者也而詳言天色地外猶殼之裹黃者則為吳之王蕃晉書天文志吳時中常侍廬江王蕃善數術傳劉洪乾象術依其法而制渾儀立論考度日前儒舊説天地之體狀如年卵天色地外猶殼之裹黃也周旋無端其形渾渾然故日渾天也周天三百六十五度五百八十九分度之百四十五半覆地上半在地下其二端謂之南極北極北極出地三十六度南極入地三十六度兩極相去一百八十二度半疆繞北極徑七十二度常見不隐謂之上規繞南極七十度常隐不見謂之下規赤道帶天之絋去兩極各
+  hash: sha256:5b8198ab75688f0441f21ba79dcd35e129095946eb3f66fb8ba5db342e59c53c
+metadata:
+  title: 地圓說
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa033.xml
+hash: sha256:d704bb8bf5cadff0c584204455090d3ba1bd30947cb80381cb0b2f0014cab2ff

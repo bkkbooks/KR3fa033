@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa033/tls/v1/juan/26
+seq: 26
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 大難可轉移更制渾象以三分為一度凡周天一丈九寸五分分之三也晉之葛洪晉書天文志載葛洪駁王光蓋天之說渾天儀注云天如雞子地如雞中黃孤居於天內天大而地小天表裹有水天地各乘氣而立載水而行周天三百六十五度四分度之一又中分之則半覆地上半繞地下故二十六宿半見半隱天轉如車軗之運也蕃自稱前儒舊說洪亦本渾天儀注學有師承豈延妄不經之說哉取其說以釋經者則為孔氏穎孔氏尚書正義渾天者以為地在其中天周其外日日初
+  hash: sha256:e21b94680d3bb178a1914f752a4995cec7f6e9d21c3d556302f823aeece31448
+metadata:
+  title: 地圓說
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa033.xml
+hash: sha256:0a85535a2fe9b65bdc1c1718bcad8d87db5764df07d665fe09705f58b224e378

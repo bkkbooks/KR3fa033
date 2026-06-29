@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa033/tls/v1/juan/42
+seq: 42
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 中國而地圓之義益明也余曰地處鄉僻藏書未備雖列之鳥能詳僅以斦有者檢而出之則有利瑪實之說見於乾坤體義利瑪實乾坤體義地與海而合一球居天球之中其度與天相應但天甚大其度廣地甚小其度狹差異耳直行北方者每二百五十里北極高一度南極低一度直行南方者每二百五十里北極低一度南極高一度每一度廣二百五十里則地之東西南北各一周有九萬里厚二萬八千六百三十六里零三十六丈上下四旁皆生齒斦居豫自太西浮海入中國至畫夜平線已見南北二極皆在平地略無高低道轉而南過大浪峰已見南極出地三十六
+  hash: sha256:2eeb939e09fd40ac6b7c02b6c8e4aded377e4e0bf53e4e545d69efe2214dd809
+metadata:
+  title: 地圓說
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa033.xml
+hash: sha256:0569e9762e03bab64dc28e79a337bd931070ee32918b28fe292f8ffb60f165e0

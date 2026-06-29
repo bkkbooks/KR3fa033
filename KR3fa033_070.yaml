@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa033/tls/v1/juan/70
+seq: 70
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 嘉慶乙亥試燈日録記
+  hash: sha256:3d5f474764797597de161b9c3f39757d050813602c9df922501fbb8549617e73
+metadata:
+  title: 地圓說
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa033.xml
+hash: sha256:c39f2effef8369195be09bd8cebe38cdac742b9cdeaa4fadce905a888621ba85

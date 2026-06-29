@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa033/tls/v1/juan/68
+seq: 68
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 渾家形如尿卵何嘗非撱圓然則西人之説皆前人所已言者西人第闡而詳之耳謂地圓之説為西人所創固非又謂西人誤會古人之説亦非也容退爰錄為地圓説雖臚列無所發明而初學覽之可因以得其概矢
+  hash: sha256:13232a820fc502525ae65ddb9b325771ce03ee78c14142dca4f247ae9acef8b4
+metadata:
+  title: 地圓說
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa033.xml
+hash: sha256:3386616f1b94c48b04d9e60cda9079b969d1b9d5da4835fc7f2c342c8c32c8d2

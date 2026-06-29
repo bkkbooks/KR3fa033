@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa033/tls/v1/juan/52
+seq: 52
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 謂南極之下一南北之中謂赤道之下凡迤南迤北漸近二極之下有一日全為畫一日全為夜者有一月二月為畫夜者正當二極之下即半平為畫半年為夜獨赤道之下終古畫夜常平此畫夜之變也其寒暑則二極下皆極寒赤道下極熱又普天之下皆一年而冬夏一周獨赤道之下一年而冬夏再周此寒暑之變也地本園體其居天中不過一點一點者無分數可論也令欲證地圓之義試如宥人居滿刺伽國者正當赤道之下此人當見南北二極俱與地平即以上盤地平線加于下盤極線其天頂線上當赤道下抵軸心是此人屹立滿刺伽地面之象次令此人北下行二百五十里當見北極出地一度南極入地
+  hash: sha256:4a9fcb091c79a29282d4bdc5f90dfc01bf0043e36dfec1768df37c9b343f56f7
+metadata:
+  title: 地圓說
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa033.xml
+hash: sha256:2fe78b3a86054d46c09b9c122c5f24ac69f58e7fbf6dfcfdd66c8735bf73430c

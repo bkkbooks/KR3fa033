@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa033/tls/v1/juan/18
+seq: 18
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 九十一度少疆黃道日之斦行也半在赤道外半在赤道內與赤道東交于角五少弱西交于奎十四少疆其赤道外極遠者去赤道二十四度斗二十一度是也其入赤道內極遠者亦二十四度井二十五度是也日南至在斗二十一度去極一百一十五度少疆是日最南取極最遠故景最長黃道斗二十一度出辰入申故日亦出辰入申日畫行地上百四十六度疆故日短夜行地下二百一十九度少弱故夜長自南至之後日去極稍近故景稍短日畫行地上度稍多故日稍長夜行地下度稍少故夜稍短日在度稍北故日稍北以至於夏至日在井二十五度去極六十七度少疆是日最北去極最近景最短黃道井二
+  hash: sha256:0bd1ecce946ba83735d1aab1f9aad738b1239f6179463e3484117accb16b1b82
+metadata:
+  title: 地圓說
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa033.xml
+hash: sha256:58f6bf7227c1c24970c6b5dd7c6895cdd7d95c1ccdedfab311f45873fdb93d56
