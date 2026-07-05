@@ -11,7 +11,6 @@ markers:
   - {type: line-break, offset: 44, content: '', id: KX_15_dup7, _xml_error: duplicate-id, _xml_original_id: KX_15}
   - {type: 'tls:seg', offset: 66, content: '', id: KR3fa033_tls_001-p7.s16}
   - {type: line-break, offset: 66, content: '', id: KX_16_dup7, _xml_error: duplicate-id, _xml_original_id: KX_16}
-  - {type: substitution, offset: 67, original: 齋, replacement: 齊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3904}}
   - {type: 'tls:seg', offset: 88, content: '', id: KR3fa033_tls_001-p7.s17}
   - {type: line-break, offset: 88, content: '', id: KX_17_dup7, _xml_error: duplicate-id, _xml_original_id: KX_17}
   - {type: 'tls:seg', offset: 110, content: '', id: KR3fa033_tls_001-p7.s18}
@@ -24,9 +23,7 @@ markers:
   - {type: line-break, offset: 176, content: '', id: KX_21_dup7, _xml_error: duplicate-id, _xml_original_id: KX_21}
   - {type: 'tls:seg', offset: 198, content: '', id: KR3fa033_tls_001-p7.s22}
   - {type: line-break, offset: 198, content: '', id: KX_22_dup7, _xml_error: duplicate-id, _xml_original_id: KX_22}
-  - {type: substitution, offset: 210, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
-  - {type: substitution, offset: 211, original: 説, replacement: 說, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3528}}
   - {type: 'tls:seg', offset: 220, content: '', id: KR3fa033_tls_001-p7.s23}
   - {type: line-break, offset: 220, content: '', id: KX_23_dup6, _xml_error: duplicate-id, _xml_original_id: KX_23}
   back: []
-hash: sha256:e00b0bf75e5107dd111f174a952401dff11c1f620ff336edcafbdc7100177b19
+hash: sha256:172014f3462dcb92d27f4eeadafca7c479e20c116e91c8bcb377ebccd0c1d8f4
